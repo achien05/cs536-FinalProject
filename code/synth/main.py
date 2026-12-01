@@ -317,20 +317,20 @@ def solve_nn(data, args, device):
         loss.backward()
 
 #added by ai to aid in finding the gradient magnitudes
-        if T == 0:
-            layer_grad_norms = [
-                f"layer_{index}={layer.weight.grad.norm().item():.10e}"
-                for index, layer in enumerate(
-                    (module for module in model if isinstance(module, nn.Linear)),
-                    start=1,
-                )
-            ]
-            print(
-                f"initial_weight_grad_norms: depth={args.depth}, "
-                f"init_mode={args.init_mode}, loss_reduction={args.loss_reduction}, "
-                f"lr={args.lr}, " + ", ".join(layer_grad_norms),
-                flush=True,
-            )
+        #if T == 0:
+        #    layer_grad_norms = [
+        #        f"layer_{index}={layer.weight.grad.norm().item():.10e}"
+        #        for index, layer in enumerate(
+        #            (module for module in model if isinstance(module, nn.Linear)),
+        #            start=1,
+        #        )
+        #    ]
+        #    print(
+        #        f"initial_weight_grad_norms: depth={args.depth}, "
+        #        f"init_mode={args.init_mode}, loss_reduction={args.loss_reduction}, "
+        #        f"lr={args.lr}, " + ", ".join(layer_grad_norms),
+        #        flush=True,
+        #    )
 #end of added
         optimizer.step()
         #===================================== new added =====================================

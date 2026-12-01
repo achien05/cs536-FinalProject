@@ -660,7 +660,7 @@ def main():
         my_plot(
             filename_list = ["./ml-100k/tb2_GD_lam0_prop0.8.txt","./ml-100k/tb2_GD_lam1.5_prop0.8.txt","./ml-100k/tb2_Adam_lam0_prop0.8.txt","./ml-100k/tb2_Adam_lam1.5_prop0.8.txt",],
             display_properties = "test_RMSE",
-            figure_title ="Hypothesis2: randomly sampled training data, with and without penalty",
+            figure_title ="Table 2: randomly sampled training data, with and without penalty",
             legend_name = ["optimizer","lambda"],
             legend_arms_name = [["GD", 0.0],["GD", 1.5],["Adam", 0.0],["Adam", 1.5]],
         )
@@ -699,6 +699,13 @@ def main():
             figure_title ="Hypothesis2: sv1 random vs head-favored vs tail-favored",
             legend_name = ["training data bias"],
             legend_arms_name = ["random", "head-favored","tail-favored"],
+        )
+        my_plot_pair(
+            filename_list = ["./hypothesis2/h2_Adam_head_lam0_prop0.8.txt","./hypothesis2/h2_Adam_head_lam1.5_prop0.8.txt","./hypothesis2/h2_Adam_tail_lam0_prop0.8.txt","./hypothesis2/h2_Adam_tail_lam1.5_prop0.8.txt"],
+            display_properties = ("train_RMSE","test_RMSE"),
+            figure_title ="Hypothesis2: train RMSE and test RMSE",
+            legend_name=["lambda", "train/test"],
+            legend_arms_name = [[0,1.5,0,1.5],["train","test"]],
         )
         
 
