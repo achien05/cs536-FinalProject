@@ -12,7 +12,7 @@ Yinghua Yin: Desublimation
 1. Recreating figures 1-3;
 2. Hypothesis 1 and its correlating trials;
 3. provide the graph plotting program;
-4. modified output to print: test_MSE, train_RMSE, full_MSE, sv1,sv5,and sv6;...
+4. modified output to print: test_MSE, train_RMSE, full_MSE, sv1,sv5,and sv6
 5. providing the random seed subcommand
 6. provide the gaussian noise pattern in 'setup_data' function 
 
