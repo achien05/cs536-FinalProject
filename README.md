@@ -1,5 +1,5 @@
 # Github Usernames:
-Andrew Chien: Andy-Cool05 (personal account, forgot to change usernames when committing and pushing), achien05
+Andrew Chien: Andy-Cool05 (personal account, forgot to change usernames when committing and pushing), achien05\
 Yinghua Yin: Desublimation
 
 # Individual Contributions:
